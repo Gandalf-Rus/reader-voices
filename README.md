@@ -78,39 +78,42 @@ with wave.open("out.wav", "wb") as wf:
 ## Voice Samples (All 29 Russian Speakers)
 
 All samples were generated locally from `model.onnx` at `speed = 1.0` (24 kHz mono WAV).
-Click **Listen** to open a sample directly in your browser's audio player. *(GitHub strips embedded `<audio>` tags in README files, so direct links are provided.)*
+
+**[▶ Open the interactive preview page (all 29 audio players on one page)](https://gandalf-rus.github.io/reader-voices/)**
+
+*(GitHub strips `<audio>` tags from README files and `raw.githubusercontent.com` forces downloads, so previews are served via GitHub Pages with proper `audio/wav` streaming.)*
 
 | Speaker | ID | Preset in Forzac | Sample |
 | --- | ---: | --- | --- |
-| `ru_zinaida` | 57 | Curated (default) | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_zinaida.wav) |
-| `ru_miyau` | 33 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_miyau.wav) |
-| `ru_saida` | 47 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_saida.wav) |
-| `ru_kermen` | 28 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_kermen.wav) |
-| `ru_alfia` | 7 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_alfia.wav) |
-| `ru_safarhuja` | 45 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_safarhuja.wav) |
-| `ru_igor` | 22 | Curated | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_igor.wav) |
-| `ru_aigul` | 1 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_aigul.wav) |
-| `ru_albina` | 3 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_albina.wav) |
-| `ru_alexandr` | 5 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_alexandr.wav) |
-| `ru_alfia2` | 9 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_alfia2.wav) |
-| `ru_bogdan` | 12 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_bogdan.wav) |
-| `ru_dmitriy` | 14 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_dmitriy.wav) |
-| `ru_eduard` | 58 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_eduard.wav) |
-| `ru_ekaterina` | 16 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_ekaterina.wav) |
-| `ru_gamat` | 20 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_gamat.wav) |
-| `ru_karina` | 24 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_karina.wav) |
-| `ru_kejilgan` | 26 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_kejilgan.wav) |
-| `ru_marat` | 31 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_marat.wav) |
-| `ru_nurgul` | 35 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_nurgul.wav) |
-| `ru_oksana` | 37 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_oksana.wav) |
-| `ru_onaoy` | 39 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_onaoy.wav) |
-| `ru_ramilia` | 41 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_ramilia.wav) |
-| `ru_roman` | 43 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_roman.wav) |
-| `ru_sibday` | 49 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_sibday.wav) |
-| `ru_vika` | 18 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_vika.wav) |
-| `ru_zara` | 51 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_zara.wav) |
-| `ru_zhadyra` | 53 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_zhadyra.wav) |
-| `ru_zhazira` | 55 | — | [Listen](https://raw.githubusercontent.com/Gandalf-Rus/reader-voices/main/samples/ru_zhazira.wav) |
+| `ru_zinaida` | 57 | Curated (default) | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_zinaida.wav) |
+| `ru_miyau` | 33 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_miyau.wav) |
+| `ru_saida` | 47 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_saida.wav) |
+| `ru_kermen` | 28 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_kermen.wav) |
+| `ru_alfia` | 7 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_alfia.wav) |
+| `ru_safarhuja` | 45 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_safarhuja.wav) |
+| `ru_igor` | 22 | Curated | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_igor.wav) |
+| `ru_aigul` | 1 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_aigul.wav) |
+| `ru_albina` | 3 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_albina.wav) |
+| `ru_alexandr` | 5 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_alexandr.wav) |
+| `ru_alfia2` | 9 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_alfia2.wav) |
+| `ru_bogdan` | 12 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_bogdan.wav) |
+| `ru_dmitriy` | 14 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_dmitriy.wav) |
+| `ru_eduard` | 58 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_eduard.wav) |
+| `ru_ekaterina` | 16 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_ekaterina.wav) |
+| `ru_gamat` | 20 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_gamat.wav) |
+| `ru_karina` | 24 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_karina.wav) |
+| `ru_kejilgan` | 26 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_kejilgan.wav) |
+| `ru_marat` | 31 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_marat.wav) |
+| `ru_nurgul` | 35 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_nurgul.wav) |
+| `ru_oksana` | 37 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_oksana.wav) |
+| `ru_onaoy` | 39 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_onaoy.wav) |
+| `ru_ramilia` | 41 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_ramilia.wav) |
+| `ru_roman` | 43 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_roman.wav) |
+| `ru_sibday` | 49 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_sibday.wav) |
+| `ru_vika` | 18 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_vika.wav) |
+| `ru_zara` | 51 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_zara.wav) |
+| `ru_zhadyra` | 53 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_zhadyra.wav) |
+| `ru_zhazira` | 55 | — | [▶ Listen](https://gandalf-rus.github.io/reader-voices/samples/ru_zhazira.wav) |
 
 ## Reproducing the Build
 
